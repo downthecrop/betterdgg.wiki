@@ -16,4 +16,6 @@ Chatters who can help you:
 
 Go to `chrome://extensions` and enable developer mode in order to force update your addons.
 
-![](http://geekthis.net/uploads/2013/10/5262c70402287-650x349.jpg)
+[![][1]][1]
+
+  [1]: https://i.imgur.com/8lxaEPy.jpg
