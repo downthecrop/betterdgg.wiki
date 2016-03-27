@@ -4,6 +4,12 @@ Please ensure that:
   - you have the latest version of bbd.gg (see: "Forcing bbd.gg update")
   - you have cleared your cookies and cache
 
+Chatters who can help you:
+
+  - downthecrop
+  - PurpleCow
+  - SgtMaximum
+
 ## Forcing bbd.gg update
 
 ### Google Chrome and Chromium
