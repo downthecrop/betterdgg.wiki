@@ -2,7 +2,7 @@
 
 ## Close Chrome and Reopen
 
-You can completely close Chrome and reopen BBDGG (and all your other extensions) will check for updates and download.
+You can completely close Chrome and reopen BBDGG (and all your other extensions) will check for and download the latest updates.
 
 
 ## Don't want to close Chrome?
